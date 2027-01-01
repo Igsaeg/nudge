@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+
+  --text-2xs: 0.75rem; /* 12px */
+  --text-xs: 0.8125rem; /* 13px */
+  --text-sm: 0.875rem; /* 14px */
+  --text-base: 1rem; /* 16px */
+  --text-md: 1.125rem; /* 18rem */
+  
+  --color-canvas: #0F1218;
+  --color-surface: #161A22;
+  --color-surface-elevated: #1C212B;
+  --color-hover: #1C212B;
+  --color-active: #262C3A;
+  --color-border: #333B4D;
+
+  --color-text-secondary: #A3ACBD;
+  --color-text-primary: #E6EAF2;
+
+  --color-accent: #8FC8EC;
+  --color-accent-hover: #A7D8F4;
+  --color-accent-subtle: #8FC8EC4D;
+
+  --color-alert: #E9C46A;
+  --color-alert-subtle: #E9C46A40;
+  --color-danger: #F08A8A;
+  --color-danger-subtle: #F08A8A40;
+
+  --spacing-icon-container: 2.375rem;
+  --spacing-icon-size: 1rem;
+
+  --spacing-header-h: 3rem;
+  --spacing-header-pl: calc(var(--spacing-header-h) / 2);
+  --spacing-header-pr: calc((var(--spacing-header-h) - var(--spacing-icon-container)) / 2);
+
+  --spacing-sidebar-w: 14rem;
+  --spacing-sidebar-p: calc((var(--spacing-icon-container) - var(--spacing-icon-size)) / 2);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-heading font-medium
+}
+
+p,
+span {
+  @apply font-body
+}
